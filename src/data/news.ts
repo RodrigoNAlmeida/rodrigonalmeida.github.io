@@ -40,16 +40,19 @@ export const news = [
 
 },
 {
-	time: "26-27 September 2026",
-	content: "Louvain la Neuve -- I will be presenting joint work with **[Marco Abbadini](https://marcoabbadini-uni.github.io/)** and **[Igor Arrieta](https://sites.google.com/view/igorarrieta/home)** on the **[Heyting-to-topos problem](https://arxiv.org/abs/2606.03861)**."
+	time: "16 September 2026",
+	content: "ILLC -- together with **[Soren Knudstorp](https://knudstorp.github.io/)**, and the special presence of **[Pawel Pawlowski](https://research.flw.ugent.be/en/pawel.pawlowski)**, we presented a proof that **[Medvedev's logic is undecidable](https://arxiv.org/abs/2609.13359)**."
 },
 {
-	time: "28 September -- 3 August 2026",
-	content: "Barcelona -- I will be visiting the **[Barcelona logic group](https://barcinologic.github.io/web/)**."
+	time: "26-27 September 2026",
+	content: "Louvain la Neuve -- I presented joint work with **[Marco Abbadini](https://marcoabbadini-uni.github.io/)** and **[Igor Arrieta](https://sites.google.com/view/igorarrieta/home)** on the **[Heyting-to-topos problem](https://arxiv.org/abs/2606.03861)**."
+},
+{
+	time: "28 September -- 3 October 2026",
+	content: "Barcelona -- I visited the **[Barcelona logic group](https://barcinologic.github.io/web/)**."
 },
 {
 	time: "29-30 October 2026",
 	content: "Amsterdam -- On the 29th of October I will organize a workshop on the topics of duality theory, algebraic logic and definability problems. On the 30th I will defend my PhD thesis."
-},
-   
+}  
 ]

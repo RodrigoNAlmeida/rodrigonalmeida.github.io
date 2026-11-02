@@ -1,7 +1,7 @@
 export const profile = {
 	fullName: 'Rodrigo Nicolau Almeida',
-	title: 'PhD student',
-	institute: 'Institute for Logic, Language and Computation of the University of Amsterdam',
+	title: 'Postdoctoral researcher',
+	institute: 'Gent University',
 	author_name: 'Rodrigo Nicolau Almeida', // Author name to be highlighted in the papers section
 	research_areas: [
 		// { title: 'Physics', description: 'Brief description of the research interest', field: 'physics' },
@@ -10,7 +10,7 @@ export const profile = {
 
 // Set equal to an empty string to hide the icon that you don't want to display
 export const social = {
-	email: 'r.dacruzsilvapinadealmeida@uva.nl',
+	email: 'rodrigo.dacruzsilvapinadealmeida@ugent.be',
 	linkedin: '',
 	x: '',
 	github: '',
